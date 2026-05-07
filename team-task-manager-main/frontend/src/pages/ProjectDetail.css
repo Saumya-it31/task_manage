@@ -1,0 +1,118 @@
+.pd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.pd-breadcrumb {
+  font-size: 13px;
+  color: var(--text2);
+  cursor: pointer;
+  margin-bottom: 6px;
+}
+.pd-breadcrumb:hover { color: var(--accent); }
+
+.pd-header h1 { font-size: 26px; }
+
+.pd-desc {
+  color: var(--text2);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.pd-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+
+.pd-tabs button {
+  background: none;
+  color: var(--text2);
+  border: none;
+  border-radius: 0;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+.pd-tabs button.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.pd-tabs button:hover { color: var(--text); }
+
+.tasks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.kanban-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .kanban-board { grid-template-columns: 1fr; }
+}
+
+.kanban-col {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  min-height: 300px;
+}
+
+.kanban-col-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.kanban-count {
+  font-size: 13px;
+  color: var(--text2);
+  background: var(--bg3);
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.kanban-tasks { display: flex; flex-direction: column; gap: 10px; }
+
+.members-list { display: flex; flex-direction: column; gap: 12px; }
+
+.member-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+}
+
+.member-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.member-info { flex: 1; }
+.member-name { font-weight: 500; font-size: 15px; }
+.member-email { font-size: 13px; color: var(--text2); }
